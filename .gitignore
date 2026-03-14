@@ -1,0 +1,7 @@
+# התעלמות מקבצי הגדרות שרת או לוגים
+error_log
+.htaccess
+node_modules/
+.DS_Store
+# אם יש קבצי הגדרות DB עם סיסמאות - אל תעלה אותם!
+config_secret.php

@@ -1,0 +1,14 @@
+Download console PNG images (transparent background) and place here:
+
+playstation.png  → https://www.pngwing.com/en/search?q=sony+playstation+1+console
+snes.png         → https://www.pngwing.com/en/search?q=super+nintendo+console
+nes.png          → https://www.pngwing.com/en/search?q=nintendo+nes+console
+n64.png          → https://www.pngwing.com/en/search?q=nintendo+64+console
+genesis.png      → https://www.pngwing.com/en/search?q=sega+genesis+console
+gba.png          → https://www.pngwing.com/en/search?q=game+boy+advance
+saturn.png       → https://www.pngwing.com/en/search?q=sega+saturn+console
+3do.png          → https://www.pngwing.com/en/search?q=3do+console
+turbografx.png   → https://www.pngwing.com/en/search?q=turbografx+16
+
+TIP: Search also on cleanpng.com or stickpng.com for better quality.
+     Best size: at least 800px wide, transparent background.
